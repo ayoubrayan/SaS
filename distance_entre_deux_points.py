@@ -1,8 +1,8 @@
 import math
-x1 = int(input("x1: "))
-y1 = int(input("y1: "))
-x2 = int(input("x2: "))
-y2 = int(input("y2: "))
+x1 = float(input("x1: "))
+y1 = float(input("y1: "))
+x2 = float(input("x2: "))
+y2 = float(input("y2: "))
 Distance = math.sqrt((x2-x1)**2+(y2-y1)**2)
 # Distance = ((x2-x1)**2+(y2-y1)**2)**0.5
 print(f"Distance : {Distance:.2f}")
